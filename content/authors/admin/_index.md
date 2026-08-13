@@ -6,7 +6,7 @@ title: Lize Alberts
 name_pronunciation: ''
 
 # Full name (for SEO)
-first_name: Lize
+first_name: Dr. Lize
 last_name: Alberts
 
 # # Pronouns (optional)
