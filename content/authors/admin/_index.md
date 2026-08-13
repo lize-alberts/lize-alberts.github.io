@@ -1,12 +1,12 @@
 ---
 # Display name
-title: Lize Alberts
+title: Dr. Lize Alberts
 
 # Name pronunciation (optional)
 name_pronunciation: ''
 
 # Full name (for SEO)
-first_name: Dr. Lize
+first_name: Lize
 last_name: Alberts
 
 # # Pronouns (optional)
